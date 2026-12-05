@@ -21,6 +21,7 @@ namespace RealEstateRental
             btnBrowse.Click += btnBrowse_Click;
             btnLogout.Click += btnLogout_Click;
             btnVisits.Click += btnVisits_Click;                 // NEW
+            btnContracts.Click += btnContracts_Click;
             txtSearch.TextChanged += txtSearch_TextChanged;
             dgvProperties.CellClick += dgvProperties_CellClick;
         }
@@ -234,7 +235,13 @@ namespace RealEstateRental
 
             btnVisits.Text = $"Visit Requests ({pending})";
         }
-
+                // Opens the contracts & payments window
+        private void btnContracts_Click(object? sender, EventArgs e)
+        {
+            using ContractsForm form = new ContractsForm();
+            form.ShowDialog();
+            LoadProperties();   // a property may now be "Rented"
+        }
         private void btnLogout_Click(object? sender, EventArgs e)
         {
             Close();   // LoginForm shows itself again when this closes

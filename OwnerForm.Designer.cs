@@ -18,6 +18,7 @@
         private void InitializeComponent()
         {
             pnlHeader = new Panel();
+            btnVisits = new Button();
             lblWelcome = new Label();
             btnLogout = new Button();
             grpDetails = new GroupBox();
@@ -38,7 +39,7 @@
             btnClear = new Button();
             lblSearch = new Label();
             txtSearch = new TextBox();
-            btnVisits = new Button();
+            btnContracts = new Button();
             pnlHeader.SuspendLayout();
             grpDetails.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numRooms).BeginInit();
@@ -49,6 +50,7 @@
             // pnlHeader
             // 
             pnlHeader.BackColor = Color.FromArgb(0, 82, 147);
+            pnlHeader.Controls.Add(btnContracts);
             pnlHeader.Controls.Add(btnVisits);
             pnlHeader.Controls.Add(lblWelcome);
             pnlHeader.Controls.Add(btnLogout);
@@ -58,6 +60,17 @@
             pnlHeader.Name = "pnlHeader";
             pnlHeader.Size = new Size(858, 45);
             pnlHeader.TabIndex = 0;
+            // 
+            // btnVisits
+            // 
+            btnVisits.BackColor = Color.White;
+            btnVisits.FlatStyle = FlatStyle.Flat;
+            btnVisits.Location = new Point(653, 11);
+            btnVisits.Name = "btnVisits";
+            btnVisits.Size = new Size(94, 23);
+            btnVisits.TabIndex = 5;
+            btnVisits.Text = "Visit Requests";
+            btnVisits.UseVisualStyleBackColor = false;
             // 
             // lblWelcome
             // 
@@ -287,16 +300,16 @@
             txtSearch.Size = new Size(263, 25);
             txtSearch.TabIndex = 3;
             // 
-            // btnVisits
+            // btnContracts
             // 
-            btnVisits.BackColor = Color.White;
-            btnVisits.FlatStyle = FlatStyle.Flat;
-            btnVisits.Location = new Point(653, 11);
-            btnVisits.Name = "btnVisits";
-            btnVisits.Size = new Size(94, 23);
-            btnVisits.TabIndex = 5;
-            btnVisits.Text = "Visit Requests";
-            btnVisits.UseVisualStyleBackColor = false;
+            btnContracts.BackColor = Color.White;
+            btnContracts.FlatStyle = FlatStyle.Flat;
+            btnContracts.Location = new Point(467, 10);
+            btnContracts.Name = "btnContracts";
+            btnContracts.Size = new Size(180, 30);
+            btnContracts.TabIndex = 4;
+            btnContracts.Text = "Contracts";
+            btnContracts.UseVisualStyleBackColor = false;
             // 
             // OwnerForm
             // 
@@ -349,5 +362,6 @@
         private TextBox txtSearch;
         private DataGridView dgvProperties;
         private Button btnVisits;
+        private Button btnContracts;
     }
 }
