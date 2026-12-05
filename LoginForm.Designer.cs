@@ -10,7 +10,6 @@
         /// <summary>
         ///  Clean up any resources being used.
         /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -29,175 +28,183 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
-            pnl_left = new Panel();
-            pic_logo = new PictureBox();
-            lbl_appName = new Label();
-            lbl_title = new Label();
-            lbl_username = new Label();
-            tb_username = new TextBox();
-            lbl_password = new Label();
-            tb_password = new TextBox();
-            cb_showPassword = new CheckBox();
-            btn_login = new Button();
-            btn_exit = new Button();
-            pnl_left.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pic_logo).BeginInit();
+            pnlLeft = new Panel();
+            lblAppName = new Label();
+            picLogo = new PictureBox();
+            lblTitle = new Label();
+            lblUsername = new Label();
+            txtUsername = new TextBox();
+            lblPassword = new Label();
+            txtPassword = new TextBox();
+            chkShowPassword = new CheckBox();
+            btnLogin = new Button();
+            btnExit = new Button();
+            pnlLeft.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picLogo).BeginInit();
             SuspendLayout();
             // 
-            // pnl_left
+            // pnlLeft
             // 
-            pnl_left.BackColor = Color.FromArgb(0, 82, 147);
-            pnl_left.Controls.Add(lbl_appName);
-            pnl_left.Controls.Add(pic_logo);
-            pnl_left.Dock = DockStyle.Left;
-            pnl_left.Location = new Point(0, 0);
-            pnl_left.Name = "pnl_left";
-            pnl_left.Size = new Size(200, 381);
-            pnl_left.TabIndex = 0;
+            pnlLeft.BackColor = Color.FromArgb(0, 82, 147);
+            pnlLeft.Controls.Add(lblAppName);
+            pnlLeft.Controls.Add(picLogo);
+            pnlLeft.Dock = DockStyle.Left;
+            pnlLeft.Location = new Point(0, 0);
+            pnlLeft.Margin = new Padding(3, 2, 3, 2);
+            pnlLeft.Name = "pnlLeft";
+            pnlLeft.Size = new Size(245, 286);
+            pnlLeft.TabIndex = 0;
             // 
-            // pic_logo
+            // lblAppName
             // 
-            pic_logo.Image = (Image)resources.GetObject("pic_logo.Image");
-            pic_logo.Location = new Point(-3, 0);
-            pic_logo.Name = "pic_logo";
-            pic_logo.Size = new Size(200, 200);
-            pic_logo.SizeMode = PictureBoxSizeMode.Zoom;
-            pic_logo.TabIndex = 1;
-            pic_logo.TabStop = false;
+            lblAppName.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblAppName.ForeColor = Color.White;
+            lblAppName.Location = new Point(18, 202);
+            lblAppName.Name = "lblAppName";
+            lblAppName.Size = new Size(210, 26);
+            lblAppName.TabIndex = 1;
+            lblAppName.Text = "Real Estate Rental";
+            lblAppName.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // lbl_appName
+            // picLogo
             // 
-            lbl_appName.AutoSize = true;
-            lbl_appName.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbl_appName.ForeColor = SystemColors.ControlLight;
-            lbl_appName.Location = new Point(12, 203);
-            lbl_appName.Name = "lbl_appName";
-            lbl_appName.Size = new Size(167, 25);
-            lbl_appName.TabIndex = 1;
-            lbl_appName.Text = "Real Estate Rental";
+            picLogo.BackColor = Color.Transparent;
+            picLogo.Image = (Image)resources.GetObject("picLogo.Image");
+            picLogo.Location = new Point(35, 38);
+            picLogo.Margin = new Padding(3, 2, 3, 2);
+            picLogo.Name = "picLogo";
+            picLogo.Size = new Size(175, 150);
+            picLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            picLogo.TabIndex = 0;
+            picLogo.TabStop = false;
             // 
-            // lbl_title
+            // lblTitle
             // 
-            lbl_title.AutoSize = true;
-            lbl_title.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbl_title.ForeColor = Color.FromArgb(0, 82, 147);
-            lbl_title.Location = new Point(316, 57);
-            lbl_title.Name = "lbl_title";
-            lbl_title.Size = new Size(179, 32);
-            lbl_title.TabIndex = 1;
-            lbl_title.Text = "Welcome Back";
+            lblTitle.AutoSize = true;
+            lblTitle.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            lblTitle.ForeColor = Color.FromArgb(0, 82, 147);
+            lblTitle.Location = new Point(289, 30);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(179, 32);
+            lblTitle.TabIndex = 1;
+            lblTitle.Text = "Welcome Back";
             // 
-            // lbl_username
+            // lblUsername
             // 
-            lbl_username.AutoSize = true;
-            lbl_username.Font = new Font("Segoe UI", 10F);
-            lbl_username.Location = new Point(241, 106);
-            lbl_username.Name = "lbl_username";
-            lbl_username.Size = new Size(71, 19);
-            lbl_username.TabIndex = 2;
-            lbl_username.Text = "Username";
+            lblUsername.AutoSize = true;
+            lblUsername.Font = new Font("Segoe UI", 10F);
+            lblUsername.Location = new Point(291, 81);
+            lblUsername.Name = "lblUsername";
+            lblUsername.Size = new Size(71, 19);
+            lblUsername.TabIndex = 2;
+            lblUsername.Text = "Username";
             // 
-            // tb_username
+            // txtUsername
             // 
-            tb_username.Font = new Font("Segoe UI", 10F);
-            tb_username.Location = new Point(318, 106);
-            tb_username.Name = "tb_username";
-            tb_username.Size = new Size(249, 25);
-            tb_username.TabIndex = 3;
+            txtUsername.Font = new Font("Segoe UI", 11F);
+            txtUsername.Location = new Point(291, 100);
+            txtUsername.Margin = new Padding(3, 2, 3, 2);
+            txtUsername.Name = "txtUsername";
+            txtUsername.Size = new Size(263, 27);
+            txtUsername.TabIndex = 3;
             // 
-            // lbl_password
+            // lblPassword
             // 
-            lbl_password.AutoSize = true;
-            lbl_password.Font = new Font("Segoe UI", 10F);
-            lbl_password.Location = new Point(245, 170);
-            lbl_password.Name = "lbl_password";
-            lbl_password.Size = new Size(67, 19);
-            lbl_password.TabIndex = 4;
-            lbl_password.Text = "Password";
+            lblPassword.AutoSize = true;
+            lblPassword.Font = new Font("Segoe UI", 10F);
+            lblPassword.Location = new Point(291, 134);
+            lblPassword.Name = "lblPassword";
+            lblPassword.Size = new Size(67, 19);
+            lblPassword.TabIndex = 4;
+            lblPassword.Text = "Password";
             // 
-            // tb_password
+            // txtPassword
             // 
-            tb_password.Font = new Font("Segoe UI", 10F);
-            tb_password.Location = new Point(318, 164);
-            tb_password.Name = "tb_password";
-            tb_password.Size = new Size(249, 25);
-            tb_password.TabIndex = 3;
-            tb_password.UseSystemPasswordChar = true;
+            txtPassword.Font = new Font("Segoe UI", 11F);
+            txtPassword.Location = new Point(291, 153);
+            txtPassword.Margin = new Padding(3, 2, 3, 2);
+            txtPassword.Name = "txtPassword";
+            txtPassword.Size = new Size(263, 27);
+            txtPassword.TabIndex = 5;
+            txtPassword.UseSystemPasswordChar = true;
             // 
-            // cb_showPassword
+            // chkShowPassword
             // 
-            cb_showPassword.AutoSize = true;
-            cb_showPassword.Location = new Point(573, 168);
-            cb_showPassword.Name = "cb_showPassword";
-            cb_showPassword.Size = new Size(108, 19);
-            cb_showPassword.TabIndex = 5;
-            cb_showPassword.Text = "Show Password";
-            cb_showPassword.UseVisualStyleBackColor = true;
+            chkShowPassword.AutoSize = true;
+            chkShowPassword.Location = new Point(291, 183);
+            chkShowPassword.Margin = new Padding(3, 2, 3, 2);
+            chkShowPassword.Name = "chkShowPassword";
+            chkShowPassword.Size = new Size(108, 19);
+            chkShowPassword.TabIndex = 6;
+            chkShowPassword.Text = "Show password";
+            chkShowPassword.UseVisualStyleBackColor = true;
             // 
-            // btn_login
+            // btnLogin
             // 
-            btn_login.BackColor = Color.FromArgb(0, 82, 147);
-            btn_login.FlatStyle = FlatStyle.Flat;
-            btn_login.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btn_login.ForeColor = SystemColors.ControlLightLight;
-            btn_login.Location = new Point(296, 267);
-            btn_login.Name = "btn_login";
-            btn_login.Size = new Size(300, 40);
-            btn_login.TabIndex = 6;
-            btn_login.Text = "Login";
-            btn_login.UseVisualStyleBackColor = false;
-            btn_login.Click += this.btn_login_Click;
+            btnLogin.BackColor = Color.FromArgb(0, 82, 147);
+            btnLogin.FlatStyle = FlatStyle.Flat;
+            btnLogin.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnLogin.ForeColor = Color.White;
+            btnLogin.Location = new Point(291, 210);
+            btnLogin.Margin = new Padding(3, 2, 3, 2);
+            btnLogin.Name = "btnLogin";
+            btnLogin.Size = new Size(262, 30);
+            btnLogin.TabIndex = 7;
+            btnLogin.Text = "Login";
+            btnLogin.UseVisualStyleBackColor = false;
             // 
-            // btn_exit
+            // btnExit
             // 
-            btn_exit.FlatStyle = FlatStyle.Flat;
-            btn_exit.Location = new Point(296, 334);
-            btn_exit.Name = "btn_exit";
-            btn_exit.Size = new Size(300, 35);
-            btn_exit.TabIndex = 7;
-            btn_exit.Text = "Exit";
-            btn_exit.UseVisualStyleBackColor = true;
+            btnExit.FlatStyle = FlatStyle.Flat;
+            btnExit.Location = new Point(291, 246);
+            btnExit.Margin = new Padding(3, 2, 3, 2);
+            btnExit.Name = "btnExit";
+            btnExit.Size = new Size(262, 26);
+            btnExit.TabIndex = 8;
+            btnExit.Text = "Exit";
+            btnExit.UseVisualStyleBackColor = true;
             // 
             // LoginForm
             // 
-            AcceptButton = btn_login;
+            AcceptButton = btnLogin;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(684, 381);
-            Controls.Add(btn_exit);
-            Controls.Add(btn_login);
-            Controls.Add(cb_showPassword);
-            Controls.Add(lbl_password);
-            Controls.Add(tb_password);
-            Controls.Add(tb_username);
-            Controls.Add(lbl_username);
-            Controls.Add(lbl_title);
-            Controls.Add(pnl_left);
+            BackColor = Color.White;
+            CancelButton = btnExit;
+            ClientSize = new Size(597, 286);
+            Controls.Add(btnExit);
+            Controls.Add(btnLogin);
+            Controls.Add(chkShowPassword);
+            Controls.Add(txtPassword);
+            Controls.Add(lblPassword);
+            Controls.Add(txtUsername);
+            Controls.Add(lblUsername);
+            Controls.Add(lblTitle);
+            Controls.Add(pnlLeft);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Margin = new Padding(3, 2, 3, 2);
             MaximizeBox = false;
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Real Estate Rental - Login";
-            Load += this.LoginForm_Load;
-            pnl_left.ResumeLayout(false);
-            pnl_left.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pic_logo).EndInit();
+            pnlLeft.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Panel pnl_left;
-        private PictureBox pic_logo;
-        private Label lbl_appName;
-        private Label lbl_title;
-        private Label lbl_username;
-        private TextBox tb_username;
-        private Label lbl_password;
-        private TextBox tb_password;
-        private CheckBox cb_showPassword;
-        private Button btn_login;
-        private Button btn_exit;
+        private Panel pnlLeft;
+        private PictureBox picLogo;
+        private Label lblAppName;
+        private Label lblTitle;
+        private Label lblUsername;
+        private TextBox txtUsername;
+        private Label lblPassword;
+        private TextBox txtPassword;
+        private CheckBox chkShowPassword;
+        private Button btnLogin;
+        private Button btnExit;
     }
 }
