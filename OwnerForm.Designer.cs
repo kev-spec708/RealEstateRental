@@ -38,24 +38,25 @@
             btnClear = new Button();
             lblSearch = new Label();
             txtSearch = new TextBox();
-            dgvProperties = new DataGridView();
+            btnVisits = new Button();
             pnlHeader.SuspendLayout();
             grpDetails.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numRooms).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numRent).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picPhoto).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dgvProperties).BeginInit();
             SuspendLayout();
             // 
             // pnlHeader
             // 
             pnlHeader.BackColor = Color.FromArgb(0, 82, 147);
+            pnlHeader.Controls.Add(btnVisits);
             pnlHeader.Controls.Add(lblWelcome);
             pnlHeader.Controls.Add(btnLogout);
             pnlHeader.Dock = DockStyle.Top;
             pnlHeader.Location = new Point(0, 0);
+            pnlHeader.Margin = new Padding(3, 2, 3, 2);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(1000, 60);
+            pnlHeader.Size = new Size(858, 45);
             pnlHeader.TabIndex = 0;
             // 
             // lblWelcome
@@ -63,9 +64,9 @@
             lblWelcome.AutoSize = true;
             lblWelcome.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
             lblWelcome.ForeColor = Color.White;
-            lblWelcome.Location = new Point(20, 14);
+            lblWelcome.Location = new Point(18, 10);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(120, 32);
+            lblWelcome.Size = new Size(93, 25);
             lblWelcome.TabIndex = 0;
             lblWelcome.Text = "Welcome";
             // 
@@ -75,9 +76,10 @@
             btnLogout.BackColor = Color.White;
             btnLogout.FlatStyle = FlatStyle.Flat;
             btnLogout.ForeColor = Color.FromArgb(0, 82, 147);
-            btnLogout.Location = new Point(880, 15);
+            btnLogout.Location = new Point(753, 11);
+            btnLogout.Margin = new Padding(3, 2, 3, 2);
             btnLogout.Name = "btnLogout";
-            btnLogout.Size = new Size(100, 30);
+            btnLogout.Size = new Size(88, 22);
             btnLogout.TabIndex = 1;
             btnLogout.Text = "Logout";
             btnLogout.UseVisualStyleBackColor = false;
@@ -100,9 +102,11 @@
             grpDetails.Controls.Add(btnDelete);
             grpDetails.Controls.Add(btnClear);
             grpDetails.Font = new Font("Segoe UI", 10F);
-            grpDetails.Location = new Point(15, 75);
+            grpDetails.Location = new Point(13, 56);
+            grpDetails.Margin = new Padding(3, 2, 3, 2);
             grpDetails.Name = "grpDetails";
-            grpDetails.Size = new Size(320, 515);
+            grpDetails.Padding = new Padding(3, 2, 3, 2);
+            grpDetails.Size = new Size(280, 386);
             grpDetails.TabIndex = 1;
             grpDetails.TabStop = false;
             grpDetails.Text = "Property Details";
@@ -110,79 +114,84 @@
             // lblType
             // 
             lblType.AutoSize = true;
-            lblType.Location = new Point(15, 30);
+            lblType.Location = new Point(13, 22);
             lblType.Name = "lblType";
-            lblType.Size = new Size(40, 23);
+            lblType.Size = new Size(37, 19);
             lblType.TabIndex = 0;
             lblType.Text = "Type";
             // 
             // cboType
             // 
             cboType.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboType.Location = new Point(15, 52);
+            cboType.Location = new Point(13, 39);
+            cboType.Margin = new Padding(3, 2, 3, 2);
             cboType.Name = "cboType";
-            cboType.Size = new Size(290, 31);
+            cboType.Size = new Size(254, 25);
             cboType.TabIndex = 1;
             // 
             // lblArea
             // 
             lblArea.AutoSize = true;
-            lblArea.Location = new Point(15, 90);
+            lblArea.Location = new Point(13, 68);
             lblArea.Name = "lblArea";
-            lblArea.Size = new Size(42, 23);
+            lblArea.Size = new Size(37, 19);
             lblArea.TabIndex = 2;
             lblArea.Text = "Area";
             // 
             // cboArea
             // 
-            cboArea.Location = new Point(15, 112);
+            cboArea.Location = new Point(13, 84);
+            cboArea.Margin = new Padding(3, 2, 3, 2);
             cboArea.Name = "cboArea";
-            cboArea.Size = new Size(290, 31);
+            cboArea.Size = new Size(254, 25);
             cboArea.TabIndex = 3;
             // 
             // lblRooms
             // 
             lblRooms.AutoSize = true;
-            lblRooms.Location = new Point(15, 150);
+            lblRooms.Location = new Point(13, 112);
             lblRooms.Name = "lblRooms";
-            lblRooms.Size = new Size(59, 23);
+            lblRooms.Size = new Size(51, 19);
             lblRooms.TabIndex = 4;
             lblRooms.Text = "Rooms";
             // 
             // numRooms
             // 
-            numRooms.Location = new Point(15, 172);
+            numRooms.Location = new Point(13, 129);
+            numRooms.Margin = new Padding(3, 2, 3, 2);
             numRooms.Maximum = new decimal(new int[] { 20, 0, 0, 0 });
             numRooms.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numRooms.Name = "numRooms";
-            numRooms.Size = new Size(130, 30);
+            numRooms.Size = new Size(114, 25);
             numRooms.TabIndex = 5;
             numRooms.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // lblRent
             // 
             lblRent.AutoSize = true;
-            lblRent.Location = new Point(160, 150);
+            lblRent.Location = new Point(140, 112);
             lblRent.Name = "lblRent";
-            lblRent.Size = new Size(135, 23);
+            lblRent.Size = new Size(113, 19);
             lblRent.TabIndex = 6;
             lblRent.Text = "Monthly Rent ($)";
             // 
             // numRent
             // 
             numRent.Increment = new decimal(new int[] { 50, 0, 0, 0 });
-            numRent.Location = new Point(160, 172);
+            numRent.Location = new Point(140, 129);
+            numRent.Margin = new Padding(3, 2, 3, 2);
             numRent.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numRent.Name = "numRent";
-            numRent.Size = new Size(145, 30);
+            numRent.Size = new Size(127, 25);
             numRent.TabIndex = 7;
             // 
             // chkRented
             // 
             chkRented.AutoSize = true;
-            chkRented.Location = new Point(15, 212);
+            chkRented.Location = new Point(13, 159);
+            chkRented.Margin = new Padding(3, 2, 3, 2);
             chkRented.Name = "chkRented";
-            chkRented.Size = new Size(85, 27);
+            chkRented.Size = new Size(71, 23);
             chkRented.TabIndex = 8;
             chkRented.Text = "Rented";
             chkRented.UseVisualStyleBackColor = true;
@@ -190,18 +199,20 @@
             // picPhoto
             // 
             picPhoto.BorderStyle = BorderStyle.FixedSingle;
-            picPhoto.Location = new Point(15, 245);
+            picPhoto.Location = new Point(13, 184);
+            picPhoto.Margin = new Padding(3, 2, 3, 2);
             picPhoto.Name = "picPhoto";
-            picPhoto.Size = new Size(290, 140);
+            picPhoto.Size = new Size(254, 106);
             picPhoto.SizeMode = PictureBoxSizeMode.Zoom;
             picPhoto.TabIndex = 9;
             picPhoto.TabStop = false;
             // 
             // btnBrowse
             // 
-            btnBrowse.Location = new Point(15, 392);
+            btnBrowse.Location = new Point(13, 294);
+            btnBrowse.Margin = new Padding(3, 2, 3, 2);
             btnBrowse.Name = "btnBrowse";
-            btnBrowse.Size = new Size(290, 32);
+            btnBrowse.Size = new Size(254, 24);
             btnBrowse.TabIndex = 10;
             btnBrowse.Text = "Choose Photo...";
             btnBrowse.UseVisualStyleBackColor = true;
@@ -211,9 +222,10 @@
             btnAdd.BackColor = Color.FromArgb(40, 167, 69);
             btnAdd.FlatStyle = FlatStyle.Flat;
             btnAdd.ForeColor = Color.White;
-            btnAdd.Location = new Point(15, 432);
+            btnAdd.Location = new Point(13, 324);
+            btnAdd.Margin = new Padding(3, 2, 3, 2);
             btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(140, 32);
+            btnAdd.Size = new Size(122, 24);
             btnAdd.TabIndex = 11;
             btnAdd.Text = "Add";
             btnAdd.UseVisualStyleBackColor = false;
@@ -223,9 +235,10 @@
             btnUpdate.BackColor = Color.FromArgb(0, 82, 147);
             btnUpdate.FlatStyle = FlatStyle.Flat;
             btnUpdate.ForeColor = Color.White;
-            btnUpdate.Location = new Point(165, 432);
+            btnUpdate.Location = new Point(144, 324);
+            btnUpdate.Margin = new Padding(3, 2, 3, 2);
             btnUpdate.Name = "btnUpdate";
-            btnUpdate.Size = new Size(140, 32);
+            btnUpdate.Size = new Size(122, 24);
             btnUpdate.TabIndex = 12;
             btnUpdate.Text = "Update";
             btnUpdate.UseVisualStyleBackColor = false;
@@ -235,9 +248,10 @@
             btnDelete.BackColor = Color.FromArgb(220, 53, 69);
             btnDelete.FlatStyle = FlatStyle.Flat;
             btnDelete.ForeColor = Color.White;
-            btnDelete.Location = new Point(15, 470);
+            btnDelete.Location = new Point(13, 352);
+            btnDelete.Margin = new Padding(3, 2, 3, 2);
             btnDelete.Name = "btnDelete";
-            btnDelete.Size = new Size(140, 32);
+            btnDelete.Size = new Size(122, 24);
             btnDelete.TabIndex = 13;
             btnDelete.Text = "Delete";
             btnDelete.UseVisualStyleBackColor = false;
@@ -245,9 +259,10 @@
             // btnClear
             // 
             btnClear.FlatStyle = FlatStyle.Flat;
-            btnClear.Location = new Point(165, 470);
+            btnClear.Location = new Point(144, 352);
+            btnClear.Margin = new Padding(3, 2, 3, 2);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(140, 32);
+            btnClear.Size = new Size(122, 24);
             btnClear.TabIndex = 14;
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = true;
@@ -256,48 +271,45 @@
             // 
             lblSearch.AutoSize = true;
             lblSearch.Font = new Font("Segoe UI", 10F);
-            lblSearch.Location = new Point(350, 80);
+            lblSearch.Location = new Point(306, 60);
             lblSearch.Name = "lblSearch";
-            lblSearch.Size = new Size(64, 23);
+            lblSearch.Size = new Size(52, 19);
             lblSearch.TabIndex = 2;
             lblSearch.Text = "Search:";
             // 
             // txtSearch
             // 
             txtSearch.Font = new Font("Segoe UI", 10F);
-            txtSearch.Location = new Point(420, 77);
+            txtSearch.Location = new Point(368, 58);
+            txtSearch.Margin = new Padding(3, 2, 3, 2);
             txtSearch.Name = "txtSearch";
             txtSearch.PlaceholderText = "Type or area...";
-            txtSearch.Size = new Size(300, 30);
+            txtSearch.Size = new Size(263, 25);
             txtSearch.TabIndex = 3;
             // 
-            // dgvProperties
+            // btnVisits
             // 
-            dgvProperties.AllowUserToAddRows = false;
-            dgvProperties.AllowUserToDeleteRows = false;
-            dgvProperties.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            dgvProperties.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvProperties.BackgroundColor = Color.White;
-            dgvProperties.Location = new Point(350, 115);
-            dgvProperties.MultiSelect = false;
-            dgvProperties.Name = "dgvProperties";
-            dgvProperties.ReadOnly = true;
-            dgvProperties.RowHeadersVisible = false;
-            dgvProperties.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvProperties.Size = new Size(635, 475);
-            dgvProperties.TabIndex = 4;
+            btnVisits.BackColor = Color.White;
+            btnVisits.FlatStyle = FlatStyle.Flat;
+            btnVisits.Location = new Point(653, 11);
+            btnVisits.Name = "btnVisits";
+            btnVisits.Size = new Size(94, 23);
+            btnVisits.TabIndex = 5;
+            btnVisits.Text = "Visit Requests";
+            btnVisits.UseVisualStyleBackColor = false;
             // 
             // OwnerForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.WhiteSmoke;
-            ClientSize = new Size(1000, 605);
-            Controls.Add(dgvProperties);
+            ClientSize = new Size(858, 454);
             Controls.Add(txtSearch);
             Controls.Add(lblSearch);
             Controls.Add(grpDetails);
             Controls.Add(pnlHeader);
+            ForeColor = Color.FromArgb(0, 82, 147);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "OwnerForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Owner Panel";
@@ -308,7 +320,6 @@
             ((System.ComponentModel.ISupportInitialize)numRooms).EndInit();
             ((System.ComponentModel.ISupportInitialize)numRent).EndInit();
             ((System.ComponentModel.ISupportInitialize)picPhoto).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dgvProperties).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -336,6 +347,6 @@
         private Button btnClear;
         private Label lblSearch;
         private TextBox txtSearch;
-        private DataGridView dgvProperties;
+        private Button btnVisits;
     }
 }
