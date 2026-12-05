@@ -20,6 +20,7 @@ namespace RealEstateRental
             btnClear.Click += btnClear_Click;
             btnBrowse.Click += btnBrowse_Click;
             btnLogout.Click += btnLogout_Click;
+            btnVisits.Click += btnVisits_Click;                 // NEW
             txtSearch.TextChanged += txtSearch_TextChanged;
             dgvProperties.CellClick += dgvProperties_CellClick;
         }
@@ -32,6 +33,7 @@ namespace RealEstateRental
             cboArea.Items.AddRange(new object[] { "Beirut", "Jounieh", "Byblos", "Tripoli", "Saida", "Tyre", "Zahle" });
 
             LoadProperties();
+            UpdateVisitsButton();                               // NEW
         }
 
         // Shows the owner's properties in the table (LINQ: Where, OrderBy, Select)
@@ -168,12 +170,13 @@ namespace RealEstateRental
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (answer != DialogResult.Yes) return;
 
-            // Remove its visit requests too (LINQ-style RemoveAll)
+            // Remove its visit requests too
             DataStore.VisitRequests.RemoveAll(v => v.PropertyId == p.Id);
             DataStore.Properties.Remove(p);
 
             LoadProperties();
             ClearFields();
+            UpdateVisitsButton();                               // NEW (count may change)
         }
 
         private void btnClear_Click(object? sender, EventArgs e)
@@ -210,6 +213,26 @@ namespace RealEstateRental
         private void txtSearch_TextChanged(object? sender, EventArgs e)
         {
             LoadProperties();   // live search while typing
+        }
+
+        // NEW: opens the visit requests window
+        private void btnVisits_Click(object? sender, EventArgs e)
+        {
+            using VisitRequestsForm form = new VisitRequestsForm();
+            form.ShowDialog();      // waits until it's closed
+            UpdateVisitsButton();   // refresh the pending count
+        }
+
+        // NEW: shows how many pending requests this owner has, e.g. "Visit Requests (2)"
+        private void UpdateVisitsButton()
+        {
+            int ownerId = DataStore.CurrentUser!.Id;
+
+            int pending = DataStore.VisitRequests.Count(v =>
+                v.Status == VisitStatus.Pending &&
+                DataStore.Properties.Any(p => p.Id == v.PropertyId && p.OwnerId == ownerId));
+
+            btnVisits.Text = $"Visit Requests ({pending})";
         }
 
         private void btnLogout_Click(object? sender, EventArgs e)

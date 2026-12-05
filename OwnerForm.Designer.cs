@@ -347,6 +347,7 @@
         private Button btnClear;
         private Label lblSearch;
         private TextBox txtSearch;
+        private DataGridView dgvProperties;
         private Button btnVisits;
     }
 }
